@@ -1,7 +1,7 @@
 # Copyright (C) 2023 Spacemit Co., Ltd.
 
 cmake_minimum_required (VERSION 3.0)
-project (v2d_test)
+project (v2d-test)
 
 aux_source_directory(dmabufheap DMABUFHEAP)
 add_library(dmabufheap SHARED ${DMABUFHEAP})
