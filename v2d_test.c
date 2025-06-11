@@ -31,7 +31,7 @@ char *pFbcCase0Body    = "/usr/share/v2d/adv_320_240_rgb888_s1_payload.fbc";
 char *pFbcCase0Raw     = "/usr/share/v2d/adv_320_240_rgb888.raw";
 char *pRawData         = "/usr/share/v2d/320_240_bt601_n.yuv";
 char *pNV12Data         = "/usr/share/v2d/1920_1080_bt601_nv12.yuv";
-char *pRGBA8888Data         = "/usr/share/v2d/1920_1080_rgba8888.rgb";
+char *pBGRA8888Data         = "/usr/share/v2d/1920_1080_bgra8888.rgb";
 char *sysfile          = "/sys/bus/platform/devices/c0100000.v2d/clkrate";
 
 struct v2d_alloc_dma_buf {
@@ -209,7 +209,7 @@ int v2d_yuv2rgb_test(void)
 		V2DLOGD("malloc fail\n");
 	}
 
-	readFile(pRGBA8888Data, tmp);
+	readFile(pBGRA8888Data, tmp);
 	real = (unsigned int *)tmp;
 	expect = (unsigned int *)pDst;
 	for (i=0; i<out.size/4; i++) {
