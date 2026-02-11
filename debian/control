@@ -1,4 +1,4 @@
-Source: k1x-v2d
+Source: v2d-test
 Section: unknown
 Priority: optional
 Maintainer: Jun <>
@@ -6,7 +6,7 @@ Build-Depends: cmake, debhelper (>=11~)
 Standards-Version: 4.1.4
 Homepage: <insert the upstream URL, if relevant>
 
-Package: k1x-v2d
+Package: v2d-test
 Architecture: any
 Multi-Arch: foreign
 Depends: ${misc:Depends}, ${shlibs:Depends}
