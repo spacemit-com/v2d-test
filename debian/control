@@ -1,7 +1,7 @@
 Source: v2d-test
 Section: unknown
 Priority: optional
-Maintainer: Jun <>
+Maintainer: Lang <lilang.zheng@spacemit.com>
 Build-Depends: cmake, debhelper (>=11~)
 Standards-Version: 4.1.4
 Homepage: <insert the upstream URL, if relevant>
