@@ -32,7 +32,7 @@ typedef unsigned short uint16_t;
 typedef unsigned int uint32_t;
 typedef unsigned long uint64_t;
 typedef uint64_t V2D_HANDLE;
-typedef int bool;
+// typedef int bool;
 
 typedef enum SPACEMIT_V2D_INPUT_LAYER_E {
     V2D_INPUT_LAYER0    =0,
