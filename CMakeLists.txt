@@ -1,6 +1,6 @@
 # Copyright (C) 2023 Spacemit Co., Ltd.
 
-cmake_minimum_required (VERSION 3.0)
+cmake_minimum_required (VERSION 3.5)
 project (k1x-v2d)
 
 aux_source_directory(dmabufheap DMABUFHEAP)
