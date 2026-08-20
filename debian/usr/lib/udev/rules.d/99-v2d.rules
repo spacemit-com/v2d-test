@@ -1,0 +1,1 @@
+ACTION=="add", KERNEL=="v2d_dev", MODE="0666"
