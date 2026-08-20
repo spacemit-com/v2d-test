@@ -10,6 +10,7 @@
 #include <fcntl.h>
 #include <unistd.h>
 #include <asm-generic/ioctl.h>
+#include <stdbool.h>
 
 #define V2D_LOG_LEVEL_DEBUG
 #ifdef V2D_LOG_LEVEL_DEBUG
